@@ -25,6 +25,11 @@
     "typescript": "^5.9.3"
   },
   "packageManager": "pnpm@10.6.1",
+  "pnpm": {
+    "overrides": {
+      "vite@>=7.0.0 <7.3.8": "7.3.8"
+    }
+  },
   "workspaces": [
     "apps/*",
     "packages/*"
